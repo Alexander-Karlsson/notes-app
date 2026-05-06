@@ -22,7 +22,7 @@ if($_SERVER['REQUEST_METHOD'] === 'POST') {
     if(empty($errors)) {
     
         $_SESSION['user_id'] = $user['id'];
-
+    
         header("Location: /notes-app/controllers/homeController.php");
         exit();
     }

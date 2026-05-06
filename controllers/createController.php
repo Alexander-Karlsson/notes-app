@@ -9,6 +9,8 @@ if($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     $title = $_POST['title'];
     $content = $_POST['text-content'];
+
+
     if(empty($content)) {
         $errors[] = "Anteckningen är tom...";
     }
@@ -18,6 +20,7 @@ if($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
 
     if(empty($errors)) {
+        
         $statement = $pdo->prepare("INSERT INTO Notes (user_id, title, content) VALUES (?, ?, ?)");
         $statement->execute([$user, $title, $content]);
 
@@ -25,6 +28,8 @@ if($_SERVER['REQUEST_METHOD'] === 'POST') {
         exit();
     }
 }
+
+
 
 require __DIR__ . '/../templates/create.php';
 ?>

@@ -6,8 +6,8 @@
             <label for="title">Titel</label>
             <input type="text" name="title">
 
-            <label for="note-content">Innehåll</label>
-            <textarea class="text-content" name="note-content" id="note-content"></textarea>
+            <label for="text-content">Innehåll</label>
+            <textarea class="text-content" name="text-content" id="text-content"></textarea>
 
             <button class="btn-primary" type="submit">Spara</button>
         </form>

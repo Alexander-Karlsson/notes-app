@@ -31,9 +31,7 @@
                                  
                         </div>
                         
-                        <div class="note-content">
-                            <?= htmlspecialchars($note['content']) ?>
-                        </div>
+                        <div class="note-content"><?= htmlspecialchars($note['content']) ?></div>
                     </li>
 
                    
